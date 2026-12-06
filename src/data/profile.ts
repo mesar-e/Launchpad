@@ -34,7 +34,7 @@ export const PROFILE_BY_LANG: Record<Language, ProfileInfo> = {
       },
       {
         category: 'Desktop & Tooling',
-        items: ['Windows Utilities', 'Git', 'Vite', 'Vercel'],
+        items: ['C# / .NET', 'Avalonia UI', 'Windows Utilities', 'Git', 'Vite', 'Vercel'],
       },
     ],
   },
@@ -71,7 +71,7 @@ export const PROFILE_BY_LANG: Record<Language, ProfileInfo> = {
       },
       {
         category: 'Masaüstü & Araçlar',
-        items: ['Windows Araçları', 'Git', 'Vite', 'Vercel'],
+        items: ['C# / .NET', 'Avalonia UI', 'Windows Araçları', 'Git', 'Vite', 'Vercel'],
       },
     ],
   },

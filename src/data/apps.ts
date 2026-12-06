@@ -3,24 +3,26 @@ import type { AppProject, Language } from '../types/portfolio';
 export const APPS_BY_LANG: Record<Language, readonly AppProject[]> = {
   en: [
     {
-      id: 'coming-in-the-future',
-      title: 'Coming in the Future',
+      id: 'save-backup-manager',
+      title: 'SaveBackupManager',
       description:
-        'No standalone applications have been released yet. Future desktop and web tools will appear here as they ship.',
-      platform: 'Web',
-      status: 'In Progress',
-      tags: ['Upcoming'],
+        'Windows desktop utility for backing up, organizing, and restoring PC game saves with offline auto-detection (15,000+ games), profile-based ZIP snapshots, and SHA-256 deduplication.',
+      platform: 'Windows',
+      status: 'Released',
+      tags: ['.NET 10', 'Avalonia UI', 'C#', 'xUnit'],
+      githubUrl: 'https://github.com/mesar-e/SaveBackupManager',
     },
   ],
   tr: [
     {
-      id: 'coming-in-the-future',
-      title: 'Yakında',
+      id: 'save-backup-manager',
+      title: 'SaveBackupManager',
       description:
-        'Henüz yayınlanmış bağımsız bir uygulama yok. Gelecek masaüstü ve web araçları hazır oldukça burada yer alacak.',
-      platform: 'Web',
-      status: 'In Progress',
-      tags: ['Yakında'],
+        'Çevrimdışı oyun algılama (15.000+ oyun), profil tabanlı ZIP yedekleme ve SHA-256 tekilleştirme özellikleriyle PC oyun kayıt dosyalarını güvenle yedekleyip geri yükleyen Windows masaüstü aracı.',
+      platform: 'Windows',
+      status: 'Released',
+      tags: ['.NET 10', 'Avalonia UI', 'C#', 'xUnit'],
+      githubUrl: 'https://github.com/mesar-e/SaveBackupManager',
     },
   ],
 };
