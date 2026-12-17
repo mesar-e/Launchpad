@@ -3,6 +3,7 @@
 **English** | [Türkçe](README.tr.md)
 
 Personal portfolio of **Musa Serkan Ergül** — a minimalist, motion-driven frontend application deployed on Vercel.
+Live link: https://launchpad-one-kappa.vercel.app
 
 ## Overview
 
